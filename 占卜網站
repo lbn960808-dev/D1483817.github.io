@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星際占卜師 | 你的每日運勢</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <section id="start-screen">
+            <div class="logo">🔮</div>
+            <h1>星際占卜</h1>
+            <p>連結宇宙能量，探索今日的命運指引</p>
+            <div class="input-group">
+                <button id="btn-draw" class="btn primary">即刻占卜</button>
+            </div>
+        </section>
+
+        <section id="loading-screen" class="hidden">
+            <canvas id="loading-canvas"></canvas>
+            <p>正在解讀星象...</p>
+        </section>
+
+        <section id="result-screen" class="hidden">
+            <div class="card">
+                <div id="res-icon" class="res-icon">✨</div>
+                <h2 id="res-title">運勢名稱</h2>
+                
+                <div class="res-details">
+                    <div class="res-item"><strong>💼 工作：</strong><span id="res-work"></span></div>
+                    <div class="res-item"><strong>🎓 學業：</strong><span id="res-study"></span></div>
+                    <div class="res-item"><strong>❤️ 愛情：</strong><span id="res-love"></span></div>
+                    <div class="res-item"><strong>💰 金錢：</strong><span id="res-money"></span></div>
+                </div>
+
+                <div class="res-summary">
+                    <p id="res-desc"></p>
+                    <div id="res-quote" class="quote"></div>
+                </div>
+
+                <button id="btn-retry" class="btn secondary">再測一次</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
